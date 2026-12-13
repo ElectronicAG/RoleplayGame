@@ -1,0 +1,939 @@
+{
+  "version": 2,
+  "id": "baff07f62772439dacbd39f76b34a801",
+  "player": "Kleper",
+  "seed": 5459651533873604611,
+  "language": "en",
+  "model": "gemini-3.5-flash-lite",
+  "mode": "local_fallback",
+  "started_at_utc": "2026-12-13T21:57:32+00:00",
+  "finished_at_utc": "2026-12-13T21:59:18+00:00",
+  "status": "completed",
+  "result": "died",
+  "reason": "The fifth decision ended outside Aurora. The horde overran your position.",
+  "maximum_turns": 5,
+  "turns_played": 5,
+  "rules": {
+    "zones_to_cross": 3,
+    "meal_turns": [
+      2,
+      4
+    ],
+    "starvation_damage": 6,
+    "noise_damage": "2 * max(0, noise - 1)",
+    "enemy_pattern": [
+      "windup",
+      "lunge",
+      "recover"
+    ],
+    "deterministic_actions": true,
+    "resource_caps": {
+      "health": 40,
+      "energy": 50,
+      "supplies": 4,
+      "ammo": 3,
+      "bandages": 2,
+      "keycards": 1
+    }
+  },
+  "initial_state": {
+    "health": 30,
+    "energy": 32,
+    "supplies": 1,
+    "ammo": 1,
+    "bandages": 1,
+    "keycards": 0,
+    "position": 0,
+    "bleeding": 0,
+    "noise": 0
+  },
+  "current_state": {
+    "health": 0,
+    "energy": 17,
+    "supplies": 0,
+    "ammo": 1,
+    "bandages": 2,
+    "keycards": 1,
+    "position": 2,
+    "bleeding": 0,
+    "noise": 0
+  },
+  "initial_world": [
+    {
+      "kind": "market",
+      "phase": 0,
+      "attack": 14,
+      "searched": false,
+      "loot": {
+        "supplies": 2,
+        "ammo": 1
+      }
+    },
+    {
+      "kind": "rooftops",
+      "phase": 1,
+      "attack": 15,
+      "searched": false,
+      "loot": {
+        "supplies": 1,
+        "ammo": 1
+      }
+    },
+    {
+      "kind": "gate",
+      "phase": 1,
+      "attack": 16,
+      "searched": false,
+      "loot": {
+        "keycards": 1,
+        "bandages": 1
+      }
+    }
+  ],
+  "current_world": [
+    {
+      "kind": "market",
+      "phase": 1,
+      "attack": 14,
+      "searched": false,
+      "loot": {
+        "supplies": 2,
+        "ammo": 1
+      }
+    },
+    {
+      "kind": "rooftops",
+      "phase": 2,
+      "attack": 15,
+      "searched": false,
+      "loot": {
+        "supplies": 1,
+        "ammo": 1
+      }
+    },
+    {
+      "kind": "gate",
+      "phase": 1,
+      "attack": 16,
+      "searched": true,
+      "loot": {
+        "keycards": 1,
+        "bandages": 1
+      }
+    }
+  ],
+  "atmosphere": {
+    "title": "AURORA — THE LAST CROSSING",
+    "intro": "The shelter's final broadcast is barely audible. There is no promised rescue. Every minute you spend outside gives the dead more time to find you.",
+    "rooms": [
+      "Wind moves the empty price tags. A shutter taps against broken glass with the rhythm of a loose tooth.",
+      "The city stretches below a mesh of wire. The nearest roof smells of rain and rust.",
+      "A light burns behind Aurora's steel gate. Nobody on the other side calls your name."
+    ],
+    "source": "local"
+  },
+  "atmosphere_warning": "Gemini unavailable (HTTP 503). Using local atmosphere; no generation retry.",
+  "api_calls": 1,
+  "generation_calls": 1,
+  "deletion_calls": 0,
+  "interactions": [],
+  "turns": [
+    {
+      "turn": 1,
+      "timestamp_utc": "2026-12-13T21:58:33+00:00",
+      "narration_source": "local",
+      "narrative": "Wind moves the empty price tags. A shutter taps against broken glass with the rhythm of a loose tooth.\n\nThe shop has two rations and one round, but NO keycard. Broken glass will make you bleed.",
+      "room_before": {
+        "kind": "market",
+        "phase": 0,
+        "attack": 14,
+        "searched": false
+      },
+      "options": [
+        {
+          "code": "stalls",
+          "costs": [
+            [
+              "energy",
+              12
+            ]
+          ],
+          "gains": [],
+          "move": true,
+          "evade": true,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": -1,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 1,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Thread quietly between the market stalls."
+        },
+        {
+          "code": "glass",
+          "costs": [
+            [
+              "energy",
+              5
+            ]
+          ],
+          "gains": [],
+          "move": true,
+          "evade": false,
+          "injury": 4,
+          "bleeding": 2,
+          "noise": 2,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 2,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Squeeze through broken glass to save energy."
+        },
+        {
+          "code": "search",
+          "costs": [
+            [
+              "energy",
+              3
+            ]
+          ],
+          "gains": [
+            [
+              "supplies",
+              2
+            ],
+            [
+              "ammo",
+              1
+            ]
+          ],
+          "move": false,
+          "evade": false,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": 0,
+          "guard": 0,
+          "search": true,
+          "cure_bleeding": false,
+          "number": 3,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Search the visible cache or body."
+        },
+        {
+          "code": "wait",
+          "costs": [],
+          "gains": [
+            [
+              "energy",
+              10
+            ]
+          ],
+          "move": false,
+          "evade": false,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": 0,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 4,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Catch your breath here, exposed to everything around you."
+        }
+      ],
+      "chosen_option": 1,
+      "action": "stalls",
+      "decision": "Thread quietly between the market stalls.",
+      "state_before": {
+        "health": 30,
+        "energy": 32,
+        "supplies": 1,
+        "ammo": 1,
+        "bandages": 1,
+        "keycards": 0,
+        "position": 0,
+        "bleeding": 0,
+        "noise": 0
+      },
+      "state_after": {
+        "health": 30,
+        "energy": 20,
+        "supplies": 1,
+        "ammo": 1,
+        "bandages": 1,
+        "keycards": 0,
+        "position": 1,
+        "bleeding": 0,
+        "noise": 0
+      },
+      "damage": {
+        "injury": 0,
+        "enemy": 0,
+        "bleeding": 0,
+        "pursuit": 0,
+        "starvation": 0,
+        "deadline": 0
+      },
+      "ration_used": false,
+      "actual_changes": {
+        "health": 0,
+        "energy": -12,
+        "supplies": 0,
+        "ammo": 0,
+        "bandages": 0,
+        "keycards": 0,
+        "position": 1,
+        "bleeding": 0,
+        "noise": 0
+      },
+      "status_after": "in_progress"
+    },
+    {
+      "turn": 2,
+      "timestamp_utc": "2026-12-13T21:58:50+00:00",
+      "narration_source": "local",
+      "narrative": "The city stretches below a mesh of wire. The nearest roof smells of rain and rust.\n\nA rooftop bag holds a ration and one round, but NO keycard. The cheap fence route causes bleeding.",
+      "room_before": {
+        "kind": "rooftops",
+        "phase": 1,
+        "attack": 15,
+        "searched": false
+      },
+      "options": [
+        {
+          "code": "climb",
+          "costs": [
+            [
+              "energy",
+              20
+            ]
+          ],
+          "gains": [],
+          "move": true,
+          "evade": true,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": 0,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 1,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Climb over the rooftops, avoiding the fence."
+        },
+        {
+          "code": "wire",
+          "costs": [
+            [
+              "energy",
+              6
+            ]
+          ],
+          "gains": [],
+          "move": true,
+          "evade": false,
+          "injury": 5,
+          "bleeding": 2,
+          "noise": 0,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 2,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Push through the razor fence."
+        },
+        {
+          "code": "search",
+          "costs": [
+            [
+              "energy",
+              3
+            ]
+          ],
+          "gains": [
+            [
+              "supplies",
+              1
+            ],
+            [
+              "ammo",
+              1
+            ]
+          ],
+          "move": false,
+          "evade": false,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": 0,
+          "guard": 0,
+          "search": true,
+          "cure_bleeding": false,
+          "number": 3,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Search the visible cache or body."
+        },
+        {
+          "code": "wait",
+          "costs": [],
+          "gains": [
+            [
+              "energy",
+              10
+            ]
+          ],
+          "move": false,
+          "evade": false,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": 0,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 4,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Catch your breath here, exposed to everything around you."
+        }
+      ],
+      "chosen_option": 1,
+      "action": "climb",
+      "decision": "Climb over the rooftops, avoiding the fence.",
+      "state_before": {
+        "health": 30,
+        "energy": 20,
+        "supplies": 1,
+        "ammo": 1,
+        "bandages": 1,
+        "keycards": 0,
+        "position": 1,
+        "bleeding": 0,
+        "noise": 0
+      },
+      "state_after": {
+        "health": 30,
+        "energy": 0,
+        "supplies": 0,
+        "ammo": 1,
+        "bandages": 1,
+        "keycards": 0,
+        "position": 2,
+        "bleeding": 0,
+        "noise": 0
+      },
+      "damage": {
+        "injury": 0,
+        "enemy": 0,
+        "bleeding": 0,
+        "pursuit": 0,
+        "starvation": 0,
+        "deadline": 0
+      },
+      "ration_used": true,
+      "actual_changes": {
+        "health": 0,
+        "energy": -20,
+        "supplies": -1,
+        "ammo": 0,
+        "bandages": 0,
+        "keycards": 0,
+        "position": 1,
+        "bleeding": 0,
+        "noise": 0
+      },
+      "status_after": "in_progress"
+    },
+    {
+      "turn": 3,
+      "timestamp_utc": "2026-12-13T21:59:05+00:00",
+      "narration_source": "local",
+      "narrative": "A light burns behind Aurora's steel gate. Nobody on the other side calls your name.\n\nA guard's body holds a keycard and a bandage. Unlocking costs 4 energy; forcing the gate costs 22 and hurts.",
+      "room_before": {
+        "kind": "gate",
+        "phase": 1,
+        "attack": 16,
+        "searched": false
+      },
+      "options": [
+        {
+          "code": "unlock",
+          "costs": [
+            [
+              "energy",
+              4
+            ],
+            [
+              "keycards",
+              1
+            ]
+          ],
+          "gains": [],
+          "move": true,
+          "evade": true,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": 0,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 1,
+          "available": false,
+          "blocked_reason": "you need 4 Energy, but you only have 0.",
+          "text": "Use a keycard to enter Aurora."
+        },
+        {
+          "code": "force",
+          "costs": [
+            [
+              "energy",
+              22
+            ]
+          ],
+          "gains": [],
+          "move": true,
+          "evade": false,
+          "injury": 7,
+          "bleeding": 0,
+          "noise": 2,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 2,
+          "available": false,
+          "blocked_reason": "you need 22 Energy, but you only have 0.",
+          "text": "Force the gate open with your body."
+        },
+        {
+          "code": "search",
+          "costs": [
+            [
+              "energy",
+              3
+            ]
+          ],
+          "gains": [
+            [
+              "keycards",
+              1
+            ],
+            [
+              "bandages",
+              1
+            ]
+          ],
+          "move": false,
+          "evade": false,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": 0,
+          "guard": 0,
+          "search": true,
+          "cure_bleeding": false,
+          "number": 3,
+          "available": false,
+          "blocked_reason": "you need 3 Energy, but you only have 0.",
+          "text": "Search the visible cache or body."
+        },
+        {
+          "code": "wait",
+          "costs": [],
+          "gains": [
+            [
+              "energy",
+              10
+            ]
+          ],
+          "move": false,
+          "evade": false,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": 0,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 4,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Catch your breath here, exposed to everything around you."
+        }
+      ],
+      "chosen_option": 4,
+      "action": "wait",
+      "decision": "Catch your breath here, exposed to everything around you.",
+      "state_before": {
+        "health": 30,
+        "energy": 0,
+        "supplies": 0,
+        "ammo": 1,
+        "bandages": 1,
+        "keycards": 0,
+        "position": 2,
+        "bleeding": 0,
+        "noise": 0
+      },
+      "state_after": {
+        "health": 14,
+        "energy": 10,
+        "supplies": 0,
+        "ammo": 1,
+        "bandages": 1,
+        "keycards": 0,
+        "position": 2,
+        "bleeding": 0,
+        "noise": 0
+      },
+      "damage": {
+        "injury": 0,
+        "enemy": 16,
+        "bleeding": 0,
+        "pursuit": 0,
+        "starvation": 0,
+        "deadline": 0
+      },
+      "ration_used": false,
+      "actual_changes": {
+        "health": -16,
+        "energy": 10,
+        "supplies": 0,
+        "ammo": 0,
+        "bandages": 0,
+        "keycards": 0,
+        "position": 0,
+        "bleeding": 0,
+        "noise": 0
+      },
+      "status_after": "in_progress"
+    },
+    {
+      "turn": 4,
+      "timestamp_utc": "2026-12-13T21:59:11+00:00",
+      "narration_source": "local",
+      "narrative": "A light burns behind Aurora's steel gate. Nobody on the other side calls your name.\n\nA guard's body holds a keycard and a bandage. Unlocking costs 4 energy; forcing the gate costs 22 and hurts.",
+      "room_before": {
+        "kind": "gate",
+        "phase": 2,
+        "attack": 16,
+        "searched": false
+      },
+      "options": [
+        {
+          "code": "unlock",
+          "costs": [
+            [
+              "energy",
+              4
+            ],
+            [
+              "keycards",
+              1
+            ]
+          ],
+          "gains": [],
+          "move": true,
+          "evade": true,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": 0,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 1,
+          "available": false,
+          "blocked_reason": "you need 1 Keycards, but you only have 0.",
+          "text": "Use a keycard to enter Aurora."
+        },
+        {
+          "code": "force",
+          "costs": [
+            [
+              "energy",
+              22
+            ]
+          ],
+          "gains": [],
+          "move": true,
+          "evade": false,
+          "injury": 7,
+          "bleeding": 0,
+          "noise": 2,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 2,
+          "available": false,
+          "blocked_reason": "you need 22 Energy, but you only have 10.",
+          "text": "Force the gate open with your body."
+        },
+        {
+          "code": "search",
+          "costs": [
+            [
+              "energy",
+              3
+            ]
+          ],
+          "gains": [
+            [
+              "keycards",
+              1
+            ],
+            [
+              "bandages",
+              1
+            ]
+          ],
+          "move": false,
+          "evade": false,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": 0,
+          "guard": 0,
+          "search": true,
+          "cure_bleeding": false,
+          "number": 3,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Search the visible cache or body."
+        },
+        {
+          "code": "wait",
+          "costs": [],
+          "gains": [
+            [
+              "energy",
+              10
+            ]
+          ],
+          "move": false,
+          "evade": false,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": 0,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 4,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Catch your breath here, exposed to everything around you."
+        }
+      ],
+      "chosen_option": 4,
+      "action": "wait",
+      "decision": "Catch your breath here, exposed to everything around you.",
+      "state_before": {
+        "health": 14,
+        "energy": 10,
+        "supplies": 0,
+        "ammo": 1,
+        "bandages": 1,
+        "keycards": 0,
+        "position": 2,
+        "bleeding": 0,
+        "noise": 0
+      },
+      "state_after": {
+        "health": 8,
+        "energy": 20,
+        "supplies": 0,
+        "ammo": 1,
+        "bandages": 1,
+        "keycards": 0,
+        "position": 2,
+        "bleeding": 0,
+        "noise": 0
+      },
+      "damage": {
+        "injury": 0,
+        "enemy": 0,
+        "bleeding": 0,
+        "pursuit": 0,
+        "starvation": 6,
+        "deadline": 0
+      },
+      "ration_used": false,
+      "actual_changes": {
+        "health": -6,
+        "energy": 10,
+        "supplies": 0,
+        "ammo": 0,
+        "bandages": 0,
+        "keycards": 0,
+        "position": 0,
+        "bleeding": 0,
+        "noise": 0
+      },
+      "status_after": "in_progress"
+    },
+    {
+      "turn": 5,
+      "timestamp_utc": "2026-12-13T21:59:18+00:00",
+      "narration_source": "local",
+      "narrative": "A light burns behind Aurora's steel gate. Nobody on the other side calls your name.\n\nA guard's body holds a keycard and a bandage. Unlocking costs 4 energy; forcing the gate costs 22 and hurts.",
+      "room_before": {
+        "kind": "gate",
+        "phase": 0,
+        "attack": 16,
+        "searched": false
+      },
+      "options": [
+        {
+          "code": "unlock",
+          "costs": [
+            [
+              "energy",
+              4
+            ],
+            [
+              "keycards",
+              1
+            ]
+          ],
+          "gains": [],
+          "move": true,
+          "evade": true,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": 0,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 1,
+          "available": false,
+          "blocked_reason": "you need 1 Keycards, but you only have 0.",
+          "text": "Use a keycard to enter Aurora."
+        },
+        {
+          "code": "force",
+          "costs": [
+            [
+              "energy",
+              22
+            ]
+          ],
+          "gains": [],
+          "move": true,
+          "evade": false,
+          "injury": 7,
+          "bleeding": 0,
+          "noise": 2,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 2,
+          "available": false,
+          "blocked_reason": "you need 22 Energy, but you only have 20.",
+          "text": "Force the gate open with your body."
+        },
+        {
+          "code": "search",
+          "costs": [
+            [
+              "energy",
+              3
+            ]
+          ],
+          "gains": [
+            [
+              "keycards",
+              1
+            ],
+            [
+              "bandages",
+              1
+            ]
+          ],
+          "move": false,
+          "evade": false,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": 0,
+          "guard": 0,
+          "search": true,
+          "cure_bleeding": false,
+          "number": 3,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Search the visible cache or body."
+        },
+        {
+          "code": "wait",
+          "costs": [],
+          "gains": [
+            [
+              "energy",
+              10
+            ]
+          ],
+          "move": false,
+          "evade": false,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": 0,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 4,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Catch your breath here, exposed to everything around you."
+        }
+      ],
+      "chosen_option": 3,
+      "action": "search",
+      "decision": "Search the visible cache or body.",
+      "state_before": {
+        "health": 8,
+        "energy": 20,
+        "supplies": 0,
+        "ammo": 1,
+        "bandages": 1,
+        "keycards": 0,
+        "position": 2,
+        "bleeding": 0,
+        "noise": 0
+      },
+      "state_after": {
+        "health": 0,
+        "energy": 17,
+        "supplies": 0,
+        "ammo": 1,
+        "bandages": 2,
+        "keycards": 1,
+        "position": 2,
+        "bleeding": 0,
+        "noise": 0
+      },
+      "damage": {
+        "injury": 0,
+        "enemy": 0,
+        "bleeding": 0,
+        "pursuit": 0,
+        "starvation": 0,
+        "deadline": 8
+      },
+      "ration_used": false,
+      "actual_changes": {
+        "health": -8,
+        "energy": -3,
+        "supplies": 0,
+        "ammo": 0,
+        "bandages": 1,
+        "keycards": 1,
+        "position": 0,
+        "bleeding": 0,
+        "noise": 0
+      },
+      "status_after": "completed"
+    }
+  ]
+}

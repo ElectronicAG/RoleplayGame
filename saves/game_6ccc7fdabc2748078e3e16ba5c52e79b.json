@@ -1,0 +1,947 @@
+{
+  "version": 2,
+  "id": "6ccc7fdabc2748078e3e16ba5c52e79b",
+  "player": "Kleper",
+  "seed": 79431161593571551,
+  "language": "es",
+  "model": "gemini-3.5-flash-lite",
+  "mode": "gemini",
+  "started_at_utc": "2026-12-13T22:00:08+00:00",
+  "finished_at_utc": "2026-12-13T22:03:24+00:00",
+  "status": "completed",
+  "result": "survived",
+  "reason": "Cruzaste la verja de Aurora con vida antes de que se agotara el plazo.",
+  "maximum_turns": 5,
+  "turns_played": 5,
+  "rules": {
+    "zones_to_cross": 3,
+    "meal_turns": [
+      2,
+      4
+    ],
+    "starvation_damage": 6,
+    "noise_damage": "2 * max(0, noise - 1)",
+    "enemy_pattern": [
+      "windup",
+      "lunge",
+      "recover"
+    ],
+    "deterministic_actions": true,
+    "resource_caps": {
+      "health": 40,
+      "energy": 50,
+      "supplies": 4,
+      "ammo": 3,
+      "bandages": 2,
+      "keycards": 1
+    }
+  },
+  "initial_state": {
+    "health": 30,
+    "energy": 32,
+    "supplies": 1,
+    "ammo": 1,
+    "bandages": 1,
+    "keycards": 0,
+    "position": 0,
+    "bleeding": 0,
+    "noise": 0
+  },
+  "current_state": {
+    "health": 13,
+    "energy": 11,
+    "supplies": 0,
+    "ammo": 1,
+    "bandages": 1,
+    "keycards": 0,
+    "position": 3,
+    "bleeding": 0,
+    "noise": 0
+  },
+  "initial_world": [
+    {
+      "kind": "street",
+      "phase": 1,
+      "attack": 15,
+      "searched": false,
+      "loot": {
+        "keycards": 1,
+        "supplies": 1
+      }
+    },
+    {
+      "kind": "tunnel",
+      "phase": 2,
+      "attack": 14,
+      "searched": false,
+      "loot": {
+        "keycards": 1,
+        "bandages": 1
+      }
+    },
+    {
+      "kind": "gate",
+      "phase": 2,
+      "attack": 14,
+      "searched": false,
+      "loot": {
+        "keycards": 1,
+        "bandages": 1
+      }
+    }
+  ],
+  "current_world": [
+    {
+      "kind": "street",
+      "phase": 1,
+      "attack": 15,
+      "searched": true,
+      "loot": {
+        "keycards": 1,
+        "supplies": 1
+      }
+    },
+    {
+      "kind": "tunnel",
+      "phase": 0,
+      "attack": 14,
+      "searched": false,
+      "loot": {
+        "keycards": 1,
+        "bandages": 1
+      }
+    },
+    {
+      "kind": "gate",
+      "phase": 0,
+      "attack": 14,
+      "searched": false,
+      "loot": {
+        "keycards": 1,
+        "bandages": 1
+      }
+    }
+  ],
+  "atmosphere": {
+    "title": "Sombra sobre el asfalto roto",
+    "intro": "La llovizna ácida empapa ruinas silenciosas. Un hedor a hierro oxidado y carne descompuesta flota en la brisa nocturna, mientras farolas parpadeantes proyectan sombras alargadas sobre adoquines fangosos y restos calcinados.",
+    "rooms": [
+      "Llovizna fría, olor a hollín y asfalto mojado. Siluetas estáticas bajo luces intermitentes y crujidos lejanos de metales.",
+      "Humedad densa, hedor a humedad y moho. Oscuridad sepulcral rota por chispas eléctricas y ecos metálicos.",
+      "Viento helado, olor a polvo y óxido. Barreras metálicas retorcidas bajo una luz grisácea y penumbras profundas."
+    ],
+    "source": "gemini"
+  },
+  "atmosphere_warning": "",
+  "api_calls": 2,
+  "generation_calls": 1,
+  "deletion_calls": 1,
+  "interactions": [
+    {
+      "id": "v1_ChdhUlVmYTRxb0xjNzh3YlVQLU0zQ2tBMBIXYVJVZmE0cW9MYzc4d2JVUC1NM0NrQTA",
+      "created_at_utc": "2026-12-13T22:00:17+00:00",
+      "deletion_status": "deleted",
+      "delete_attempts": 1,
+      "deleted_at_utc": "2026-12-13T22:00:18+00:00",
+      "deletion_error": null
+    }
+  ],
+  "turns": [
+    {
+      "turn": 1,
+      "timestamp_utc": "2026-12-13T22:01:40+00:00",
+      "narration_source": "gemini",
+      "narrative": "Llovizna fría, olor a hollín y asfalto mojado. Siluetas estáticas bajo luces intermitentes y crujidos lejanos de metales.\n\nLa ambulancia contiene una tarjeta y una ración. Registrarla consume una decisión y te deja expuesto.",
+      "room_before": {
+        "kind": "street",
+        "phase": 1,
+        "attack": 15,
+        "searched": false
+      },
+      "options": [
+        {
+          "code": "slip",
+          "costs": [
+            [
+              "energy",
+              14
+            ]
+          ],
+          "gains": [],
+          "move": true,
+          "evade": true,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": -1,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 1,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Escabullirte por el callejón cubierto."
+        },
+        {
+          "code": "shoot",
+          "costs": [
+            [
+              "energy",
+              2
+            ],
+            [
+              "ammo",
+              1
+            ]
+          ],
+          "gains": [],
+          "move": true,
+          "evade": true,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": 3,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 2,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Disparar y cruzar mientras los infectados se apartan."
+        },
+        {
+          "code": "search",
+          "costs": [
+            [
+              "energy",
+              3
+            ]
+          ],
+          "gains": [
+            [
+              "keycards",
+              1
+            ],
+            [
+              "supplies",
+              1
+            ]
+          ],
+          "move": false,
+          "evade": false,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": 0,
+          "guard": 0,
+          "search": true,
+          "cure_bleeding": false,
+          "number": 3,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Registrar el alijo o el cadáver visible."
+        },
+        {
+          "code": "wait",
+          "costs": [],
+          "gains": [
+            [
+              "energy",
+              10
+            ]
+          ],
+          "move": false,
+          "evade": false,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": 0,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 4,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Recuperar el aliento aquí, expuesto a lo que te rodea."
+        }
+      ],
+      "chosen_option": 3,
+      "action": "search",
+      "decision": "Registrar el alijo o el cadáver visible.",
+      "state_before": {
+        "health": 30,
+        "energy": 32,
+        "supplies": 1,
+        "ammo": 1,
+        "bandages": 1,
+        "keycards": 0,
+        "position": 0,
+        "bleeding": 0,
+        "noise": 0
+      },
+      "state_after": {
+        "health": 15,
+        "energy": 29,
+        "supplies": 2,
+        "ammo": 1,
+        "bandages": 1,
+        "keycards": 1,
+        "position": 0,
+        "bleeding": 0,
+        "noise": 0
+      },
+      "damage": {
+        "injury": 0,
+        "enemy": 15,
+        "bleeding": 0,
+        "pursuit": 0,
+        "starvation": 0,
+        "deadline": 0
+      },
+      "ration_used": false,
+      "actual_changes": {
+        "health": -15,
+        "energy": -3,
+        "supplies": 1,
+        "ammo": 0,
+        "bandages": 0,
+        "keycards": 1,
+        "position": 0,
+        "bleeding": 0,
+        "noise": 0
+      },
+      "status_after": "in_progress"
+    },
+    {
+      "turn": 2,
+      "timestamp_utc": "2026-12-13T22:02:25+00:00",
+      "narration_source": "gemini",
+      "narrative": "Llovizna fría, olor a hollín y asfalto mojado. Siluetas estáticas bajo luces intermitentes y crujidos lejanos de metales.\n\nYa recogiste los suministros visibles de este lugar.",
+      "room_before": {
+        "kind": "street",
+        "phase": 2,
+        "attack": 15,
+        "searched": true
+      },
+      "options": [
+        {
+          "code": "slip",
+          "costs": [
+            [
+              "energy",
+              14
+            ]
+          ],
+          "gains": [],
+          "move": true,
+          "evade": true,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": -1,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 1,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Escabullirte por el callejón cubierto."
+        },
+        {
+          "code": "shoot",
+          "costs": [
+            [
+              "energy",
+              2
+            ],
+            [
+              "ammo",
+              1
+            ]
+          ],
+          "gains": [],
+          "move": true,
+          "evade": true,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": 3,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 2,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Disparar y cruzar mientras los infectados se apartan."
+        },
+        {
+          "code": "eat",
+          "costs": [
+            [
+              "supplies",
+              1
+            ]
+          ],
+          "gains": [
+            [
+              "energy",
+              16
+            ],
+            [
+              "health",
+              4
+            ]
+          ],
+          "move": false,
+          "evade": false,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": 0,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 3,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Comer una ración para recuperar energía y algo de vida."
+        },
+        {
+          "code": "wait",
+          "costs": [],
+          "gains": [
+            [
+              "energy",
+              10
+            ]
+          ],
+          "move": false,
+          "evade": false,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": 0,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 4,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Recuperar el aliento aquí, expuesto a lo que te rodea."
+        }
+      ],
+      "chosen_option": 3,
+      "action": "eat",
+      "decision": "Comer una ración para recuperar energía y algo de vida.",
+      "state_before": {
+        "health": 15,
+        "energy": 29,
+        "supplies": 2,
+        "ammo": 1,
+        "bandages": 1,
+        "keycards": 1,
+        "position": 0,
+        "bleeding": 0,
+        "noise": 0
+      },
+      "state_after": {
+        "health": 19,
+        "energy": 45,
+        "supplies": 0,
+        "ammo": 1,
+        "bandages": 1,
+        "keycards": 1,
+        "position": 0,
+        "bleeding": 0,
+        "noise": 0
+      },
+      "damage": {
+        "injury": 0,
+        "enemy": 0,
+        "bleeding": 0,
+        "pursuit": 0,
+        "starvation": 0,
+        "deadline": 0
+      },
+      "ration_used": true,
+      "actual_changes": {
+        "health": 4,
+        "energy": 16,
+        "supplies": -2,
+        "ammo": 0,
+        "bandages": 0,
+        "keycards": 0,
+        "position": 0,
+        "bleeding": 0,
+        "noise": 0
+      },
+      "status_after": "in_progress"
+    },
+    {
+      "turn": 3,
+      "timestamp_utc": "2026-12-13T22:02:35+00:00",
+      "narration_source": "gemini",
+      "narrative": "Llovizna fría, olor a hollín y asfalto mojado. Siluetas estáticas bajo luces intermitentes y crujidos lejanos de metales.\n\nYa recogiste los suministros visibles de este lugar.",
+      "room_before": {
+        "kind": "street",
+        "phase": 0,
+        "attack": 15,
+        "searched": true
+      },
+      "options": [
+        {
+          "code": "slip",
+          "costs": [
+            [
+              "energy",
+              14
+            ]
+          ],
+          "gains": [],
+          "move": true,
+          "evade": true,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": -1,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 1,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Escabullirte por el callejón cubierto."
+        },
+        {
+          "code": "shoot",
+          "costs": [
+            [
+              "energy",
+              2
+            ],
+            [
+              "ammo",
+              1
+            ]
+          ],
+          "gains": [],
+          "move": true,
+          "evade": true,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": 3,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 2,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Disparar y cruzar mientras los infectados se apartan."
+        },
+        {
+          "code": "guard",
+          "costs": [],
+          "gains": [
+            [
+              "energy",
+              2
+            ]
+          ],
+          "move": false,
+          "evade": false,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": 0,
+          "guard": 10,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 3,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Protegerte del siguiente ataque; recuperas solo 2 de energía."
+        },
+        {
+          "code": "wait",
+          "costs": [],
+          "gains": [
+            [
+              "energy",
+              10
+            ]
+          ],
+          "move": false,
+          "evade": false,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": 0,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 4,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Recuperar el aliento aquí, expuesto a lo que te rodea."
+        }
+      ],
+      "chosen_option": 1,
+      "action": "slip",
+      "decision": "Escabullirte por el callejón cubierto.",
+      "state_before": {
+        "health": 19,
+        "energy": 45,
+        "supplies": 0,
+        "ammo": 1,
+        "bandages": 1,
+        "keycards": 1,
+        "position": 0,
+        "bleeding": 0,
+        "noise": 0
+      },
+      "state_after": {
+        "health": 19,
+        "energy": 31,
+        "supplies": 0,
+        "ammo": 1,
+        "bandages": 1,
+        "keycards": 1,
+        "position": 1,
+        "bleeding": 0,
+        "noise": 0
+      },
+      "damage": {
+        "injury": 0,
+        "enemy": 0,
+        "bleeding": 0,
+        "pursuit": 0,
+        "starvation": 0,
+        "deadline": 0
+      },
+      "ration_used": false,
+      "actual_changes": {
+        "health": 0,
+        "energy": -14,
+        "supplies": 0,
+        "ammo": 0,
+        "bandages": 0,
+        "keycards": 0,
+        "position": 1,
+        "bleeding": 0,
+        "noise": 0
+      },
+      "status_after": "in_progress"
+    },
+    {
+      "turn": 4,
+      "timestamp_utc": "2026-12-13T22:03:14+00:00",
+      "narration_source": "gemini",
+      "narrative": "Humedad densa, hedor a humedad y moho. Oscuridad sepulcral rota por chispas eléctricas y ecos metálicos.\n\nUn trabajador lleva una tarjeta y una venda. La comida puede distraer a los infectados.",
+      "room_before": {
+        "kind": "tunnel",
+        "phase": 2,
+        "attack": 14,
+        "searched": false
+      },
+      "options": [
+        {
+          "code": "ledge",
+          "costs": [
+            [
+              "energy",
+              16
+            ]
+          ],
+          "gains": [],
+          "move": true,
+          "evade": true,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": 0,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 1,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Cruzar sobre el agua por la cornisa estrecha."
+        },
+        {
+          "code": "bait",
+          "costs": [
+            [
+              "energy",
+              4
+            ],
+            [
+              "supplies",
+              1
+            ]
+          ],
+          "gains": [],
+          "move": true,
+          "evade": true,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": -1,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 2,
+          "available": false,
+          "blocked_reason": "necesitas 1 de Raciones, pero solo tienes 0.",
+          "text": "Gastar una ración para alejar a los infectados."
+        },
+        {
+          "code": "search",
+          "costs": [
+            [
+              "energy",
+              3
+            ]
+          ],
+          "gains": [
+            [
+              "keycards",
+              1
+            ],
+            [
+              "bandages",
+              1
+            ]
+          ],
+          "move": false,
+          "evade": false,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": 0,
+          "guard": 0,
+          "search": true,
+          "cure_bleeding": false,
+          "number": 3,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Registrar el alijo o el cadáver visible."
+        },
+        {
+          "code": "wait",
+          "costs": [],
+          "gains": [
+            [
+              "energy",
+              10
+            ]
+          ],
+          "move": false,
+          "evade": false,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": 0,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 4,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Recuperar el aliento aquí, expuesto a lo que te rodea."
+        }
+      ],
+      "chosen_option": 1,
+      "action": "ledge",
+      "decision": "Cruzar sobre el agua por la cornisa estrecha.",
+      "state_before": {
+        "health": 19,
+        "energy": 31,
+        "supplies": 0,
+        "ammo": 1,
+        "bandages": 1,
+        "keycards": 1,
+        "position": 1,
+        "bleeding": 0,
+        "noise": 0
+      },
+      "state_after": {
+        "health": 13,
+        "energy": 15,
+        "supplies": 0,
+        "ammo": 1,
+        "bandages": 1,
+        "keycards": 1,
+        "position": 2,
+        "bleeding": 0,
+        "noise": 0
+      },
+      "damage": {
+        "injury": 0,
+        "enemy": 0,
+        "bleeding": 0,
+        "pursuit": 0,
+        "starvation": 6,
+        "deadline": 0
+      },
+      "ration_used": false,
+      "actual_changes": {
+        "health": -6,
+        "energy": -16,
+        "supplies": 0,
+        "ammo": 0,
+        "bandages": 0,
+        "keycards": 0,
+        "position": 1,
+        "bleeding": 0,
+        "noise": 0
+      },
+      "status_after": "in_progress"
+    },
+    {
+      "turn": 5,
+      "timestamp_utc": "2026-12-13T22:03:24+00:00",
+      "narration_source": "gemini",
+      "narrative": "Viento helado, olor a polvo y óxido. Barreras metálicas retorcidas bajo una luz grisácea y penumbras profundas.\n\nEl cadáver de un guardia tiene una tarjeta y una venda. Abrir cuesta 4 de energía; forzar cuesta 22 y causa heridas.",
+      "room_before": {
+        "kind": "gate",
+        "phase": 2,
+        "attack": 14,
+        "searched": false
+      },
+      "options": [
+        {
+          "code": "unlock",
+          "costs": [
+            [
+              "energy",
+              4
+            ],
+            [
+              "keycards",
+              1
+            ]
+          ],
+          "gains": [],
+          "move": true,
+          "evade": true,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": 0,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 1,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Usar una tarjeta para entrar en Aurora."
+        },
+        {
+          "code": "force",
+          "costs": [
+            [
+              "energy",
+              22
+            ]
+          ],
+          "gains": [],
+          "move": true,
+          "evade": false,
+          "injury": 7,
+          "bleeding": 0,
+          "noise": 2,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 2,
+          "available": false,
+          "blocked_reason": "necesitas 22 de Energía, pero solo tienes 15.",
+          "text": "Forzar la verja con tu cuerpo."
+        },
+        {
+          "code": "search",
+          "costs": [
+            [
+              "energy",
+              3
+            ]
+          ],
+          "gains": [
+            [
+              "keycards",
+              1
+            ],
+            [
+              "bandages",
+              1
+            ]
+          ],
+          "move": false,
+          "evade": false,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": 0,
+          "guard": 0,
+          "search": true,
+          "cure_bleeding": false,
+          "number": 3,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Registrar el alijo o el cadáver visible."
+        },
+        {
+          "code": "wait",
+          "costs": [],
+          "gains": [
+            [
+              "energy",
+              10
+            ]
+          ],
+          "move": false,
+          "evade": false,
+          "injury": 0,
+          "bleeding": 0,
+          "noise": 0,
+          "guard": 0,
+          "search": false,
+          "cure_bleeding": false,
+          "number": 4,
+          "available": true,
+          "blocked_reason": null,
+          "text": "Recuperar el aliento aquí, expuesto a lo que te rodea."
+        }
+      ],
+      "chosen_option": 1,
+      "action": "unlock",
+      "decision": "Usar una tarjeta para entrar en Aurora.",
+      "state_before": {
+        "health": 13,
+        "energy": 15,
+        "supplies": 0,
+        "ammo": 1,
+        "bandages": 1,
+        "keycards": 1,
+        "position": 2,
+        "bleeding": 0,
+        "noise": 0
+      },
+      "state_after": {
+        "health": 13,
+        "energy": 11,
+        "supplies": 0,
+        "ammo": 1,
+        "bandages": 1,
+        "keycards": 0,
+        "position": 3,
+        "bleeding": 0,
+        "noise": 0
+      },
+      "damage": {
+        "injury": 0,
+        "enemy": 0,
+        "bleeding": 0,
+        "pursuit": 0,
+        "starvation": 0,
+        "deadline": 0
+      },
+      "ration_used": false,
+      "actual_changes": {
+        "health": 0,
+        "energy": -4,
+        "supplies": 0,
+        "ammo": 0,
+        "bandages": 0,
+        "keycards": -1,
+        "position": 1,
+        "bleeding": 0,
+        "noise": 0
+      },
+      "status_after": "completed"
+    }
+  ]
+}
