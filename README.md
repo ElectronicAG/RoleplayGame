@@ -1,6 +1,6 @@
 # AURORA — Five Decisions Before Dawn
 
-AURORA is a zombie survival RPG played entirely in the terminal. You must cross three dangerous zones and enter the Aurora shelter in **no more than five decisions**.
+AURORA is a bilingual zombie survival RPG played entirely in the terminal. You must cross three dangerous zones and enter the Aurora shelter in **no more than five decisions**.
 
 The world rewards planning: resources are limited, enemy attacks are announced, wounds persist, and waiting can kill you. Python controls the complete game. Gemini can optionally write a small atmosphere pack before the run starts.
 
@@ -65,7 +65,7 @@ Create `.env` in the project root:
 
 ```dotenv
 GEMINI_API_KEY=your_api_key_here
-GEMINI_MODEL=your_model
+GEMINI_MODEL=gemini-4-hydrogen
 ```
 
 Existing environment variables take priority over `.env`. Keep your real key out of version control. The key is not included in game logs.
@@ -455,6 +455,12 @@ Read the warning and the JSON cleanup record. A failed deletion remains recorded
 - Change atmosphere prompting or parsing in `master.py`. Bump `ATMOSPHERE_VERSION` when old cached prose should no longer be reused.
 - When changing the decision limit, also review meal turns, world balance, menu instructions, atmosphere prompts, and tests.
 - Add regression tests for new effects and check that planning can still produce a viable route.
+
+## AI-assisted development
+
+This project was developed with AI assistance from **ChatGPT**, using **GPT-6.1 Sol** with the **Extra High** reasoning setting. The assistance covered project structure, Python code generation and refinement, debugging, automated tests, gameplay balancing, and documentation.
+
+During gameplay, the optional Gemini integration generates initial atmospheric prose. Python controls the game rules, resource validation, damage, and outcomes.
 
 ## Further reading
 
