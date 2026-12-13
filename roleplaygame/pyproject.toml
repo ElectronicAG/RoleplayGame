@@ -1,0 +1,17 @@
+[project]
+name = "roleplaygame"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Alan Gomez", email = "gomezpazalansamuel@gmail.com" }
+]
+requires-python = ">=3.15"
+dependencies = []
+
+[project.scripts]
+roleplaygame = "roleplaygame:main"
+
+[build-system]
+requires = ["uv_build>=0.12.22,<0.13.0"]
+build-backend = "uv_build"
