@@ -1,0 +1,12 @@
+{
+  "title": "Sombras en el asfalto",
+  "intro": "La lluvia golpea el pavimento agrietado bajo un cielo plomizo. Un olor a óxido y humedad impregna el aire frío. A lo lejos, el viento arrastra ecos metálicos entre edificios silenciosos y oscuros.",
+  "rooms": [
+    "La calle desierta brilla bajo farolas parpadeantes. Charcos turbios reflejan la niebla espesa mientras el viento silba entre vehículos abandonados.",
+    "El túnel huele a moho y tierra mojada. Goteras constantes resuenan en la penumbra, donde la luz apenas alcanza las paredes húmedas.",
+    "Frente al portón metálico, la neblina se espesa. El frío corta el aire y un silencio pesado"
+  ],
+  "source": "gemini",
+  "key": "994db7f4736ad7a92fa7ef6b",
+  "version": 2
+}

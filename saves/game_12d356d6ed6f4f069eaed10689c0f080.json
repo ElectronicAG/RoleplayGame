@@ -1,0 +1,152 @@
+{
+  "version": 2,
+  "id": "12d356d6ed6f4f069eaed10689c0f080",
+  "player": "Ans",
+  "seed": 12274632974715714262,
+  "language": "es",
+  "model": "gemini-4-hydrogen",
+  "mode": "gemini",
+  "started_at_utc": "2026-12-13T22:16:02+00:00",
+  "finished_at_utc": "2026-12-13T22:16:49+00:00",
+  "status": "abandoned",
+  "result": null,
+  "reason": "El jugador interrumpió la partida.",
+  "maximum_turns": 5,
+  "turns_played": 0,
+  "rules": {
+    "zones_to_cross": 3,
+    "meal_turns": [
+      2,
+      4
+    ],
+    "starvation_damage": 6,
+    "noise_damage": "2 * max(0, noise - 1)",
+    "enemy_pattern": [
+      "windup",
+      "lunge",
+      "recover"
+    ],
+    "deterministic_actions": true,
+    "resource_caps": {
+      "health": 40,
+      "energy": 50,
+      "supplies": 4,
+      "ammo": 3,
+      "bandages": 2,
+      "keycards": 1
+    }
+  },
+  "initial_state": {
+    "health": 30,
+    "energy": 32,
+    "supplies": 1,
+    "ammo": 1,
+    "bandages": 1,
+    "keycards": 0,
+    "position": 0,
+    "bleeding": 0,
+    "noise": 0
+  },
+  "current_state": {
+    "health": 30,
+    "energy": 32,
+    "supplies": 1,
+    "ammo": 1,
+    "bandages": 1,
+    "keycards": 0,
+    "position": 0,
+    "bleeding": 0,
+    "noise": 0
+  },
+  "initial_world": [
+    {
+      "kind": "street",
+      "phase": 0,
+      "attack": 18,
+      "searched": false,
+      "loot": {
+        "keycards": 1,
+        "supplies": 1
+      }
+    },
+    {
+      "kind": "tunnel",
+      "phase": 1,
+      "attack": 16,
+      "searched": false,
+      "loot": {
+        "keycards": 1,
+        "bandages": 1
+      }
+    },
+    {
+      "kind": "gate",
+      "phase": 1,
+      "attack": 16,
+      "searched": false,
+      "loot": {
+        "keycards": 1,
+        "bandages": 1
+      }
+    }
+  ],
+  "current_world": [
+    {
+      "kind": "street",
+      "phase": 0,
+      "attack": 18,
+      "searched": false,
+      "loot": {
+        "keycards": 1,
+        "supplies": 1
+      }
+    },
+    {
+      "kind": "tunnel",
+      "phase": 1,
+      "attack": 16,
+      "searched": false,
+      "loot": {
+        "keycards": 1,
+        "bandages": 1
+      }
+    },
+    {
+      "kind": "gate",
+      "phase": 1,
+      "attack": 16,
+      "searched": false,
+      "loot": {
+        "keycards": 1,
+        "bandages": 1
+      }
+    }
+  ],
+  "atmosphere": {
+    "title": "Sombras en el asfalto",
+    "intro": "La lluvia golpea el pavimento agrietado bajo un cielo plomizo. Un olor a óxido y humedad impregna el aire frío. A lo lejos, el viento arrastra ecos metálicos entre edificios silenciosos y oscuros.",
+    "rooms": [
+      "La calle desierta brilla bajo farolas parpadeantes. Charcos turbios reflejan la niebla espesa mientras el viento silba entre vehículos abandonados.",
+      "El túnel huele a moho y tierra mojada. Goteras constantes resuenan en la penumbra, donde la luz apenas alcanza las paredes húmedas.",
+      "Frente al portón metálico, la neblina se espesa. El frío corta el aire y un silencio pesado"
+    ],
+    "source": "gemini"
+  },
+  "atmosphere_warning": "",
+  "api_calls": 2,
+  "generation_calls": 1,
+  "deletion_calls": 1,
+  "interactions": [
+    {
+      "id": "v1_ChdJeGtmYTRILU5KaXJ5dE1QeVlfbndBTRIXSXhrZmE0SC1OSmlyeXRNUHlZX253QU0",
+      "created_at_utc": "2026-12-13T22:16:12+00:00",
+      "deletion_status": "deleted",
+      "delete_attempts": 1,
+      "deleted_at_utc": "2026-12-13T22:16:12+00:00",
+      "deletion_error": null
+    }
+  ],
+  "turns": []
+}
+
+￼
