@@ -1,6 +1,6 @@
 # AURORA — Five Decisions Before Dawn
 
-AURORA is a bilingual zombie survival RPG played entirely in the terminal. You must cross three dangerous zones and enter the Aurora shelter in **no more than five decisions**.
+AURORA is a zombie survival RPG played entirely in the terminal. You must cross three dangerous zones and enter the Aurora shelter in **no more than five decisions**.
 
 The world rewards planning: resources are limited, enemy attacks are announced, wounds persist, and waiting can kill you. Python controls the complete game. Gemini can optionally write a small atmosphere pack before the run starts.
 

@@ -1,0 +1,150 @@
+{
+  "version": 2,
+  "id": "03ca84ecf7314ee7835de0d63f99d52a",
+  "player": "Kleper",
+  "seed": 4173873415940932972,
+  "language": "es",
+  "model": "gemini-4-hydrogen",
+  "mode": "local_fallback",
+  "started_at_utc": "2026-12-13T23:05:20+00:00",
+  "finished_at_utc": null,
+  "status": "in_progress",
+  "result": null,
+  "reason": null,
+  "maximum_turns": 5,
+  "turns_played": 0,
+  "rules": {
+    "zones_to_cross": 3,
+    "meal_turns": [
+      2,
+      4
+    ],
+    "starvation_damage": 6,
+    "noise_damage": "2 * max(0, noise - 1)",
+    "enemy_pattern": [
+      "windup",
+      "lunge",
+      "recover"
+    ],
+    "deterministic_actions": true,
+    "resource_caps": {
+      "health": 40,
+      "energy": 50,
+      "supplies": 4,
+      "ammo": 3,
+      "bandages": 2,
+      "keycards": 1
+    }
+  },
+  "initial_state": {
+    "health": 30,
+    "energy": 32,
+    "supplies": 1,
+    "ammo": 1,
+    "bandages": 1,
+    "keycards": 0,
+    "position": 0,
+    "bleeding": 0,
+    "noise": 0
+  },
+  "current_state": {
+    "health": 30,
+    "energy": 32,
+    "supplies": 1,
+    "ammo": 1,
+    "bandages": 1,
+    "keycards": 0,
+    "position": 0,
+    "bleeding": 0,
+    "noise": 0
+  },
+  "initial_world": [
+    {
+      "kind": "street",
+      "phase": 1,
+      "attack": 14,
+      "searched": false,
+      "loot": {
+        "keycards": 1,
+        "supplies": 1
+      }
+    },
+    {
+      "kind": "tunnel",
+      "phase": 2,
+      "attack": 16,
+      "searched": false,
+      "loot": {
+        "keycards": 1,
+        "bandages": 1
+      }
+    },
+    {
+      "kind": "gate",
+      "phase": 1,
+      "attack": 16,
+      "searched": false,
+      "loot": {
+        "keycards": 1,
+        "bandages": 1
+      }
+    }
+  ],
+  "current_world": [
+    {
+      "kind": "street",
+      "phase": 1,
+      "attack": 14,
+      "searched": false,
+      "loot": {
+        "keycards": 1,
+        "supplies": 1
+      }
+    },
+    {
+      "kind": "tunnel",
+      "phase": 2,
+      "attack": 16,
+      "searched": false,
+      "loot": {
+        "keycards": 1,
+        "bandages": 1
+      }
+    },
+    {
+      "kind": "gate",
+      "phase": 1,
+      "attack": 16,
+      "searched": false,
+      "loot": {
+        "keycards": 1,
+        "bandages": 1
+      }
+    }
+  ],
+  "atmosphere": {
+    "title": "AURORA — EL ÚLTIMO CRUCE",
+    "intro": "La última transmisión del refugio apenas se oye. Nadie promete un rescate. Cada minuto que pasas fuera da a los muertos más tiempo para encontrarte.",
+    "rooms": [
+      "La lluvia llena las marcas de la ambulancia abandonada. Algo respira donde antes llegaban sus faros.",
+      "El agua negra arrastra mascarillas junto a la pasarela. El hormigón amplifica cada respiración.",
+      "Una luz arde detrás de la verja de acero. Nadie al otro lado pronuncia tu nombre."
+    ],
+    "source": "local"
+  },
+  "atmosphere_warning": "La ambientación de Gemini no es válida. Se usará texto local sin repetir la generación.",
+  "api_calls": 2,
+  "generation_calls": 1,
+  "deletion_calls": 1,
+  "interactions": [
+    {
+      "id": "v1_ChdzU1FmYTktV042S1B5dE1QM0xPSnFRYxIXc1NRZmE5LVdONktQeXRNUDNMT0pxUWM",
+      "created_at_utc": "2026-12-13T23:05:26+00:00",
+      "deletion_status": "deleted",
+      "delete_attempts": 1,
+      "deleted_at_utc": "2026-12-13T23:05:27+00:00",
+      "deletion_error": null
+    }
+  ],
+  "turns": []
+}

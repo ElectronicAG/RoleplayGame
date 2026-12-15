@@ -1,0 +1,150 @@
+{
+  "version": 2,
+  "id": "478fd8f80dac4d5383419eaed2d606c1",
+  "player": "Mami",
+  "seed": 16902042254596640956,
+  "language": "es",
+  "model": "gemini-3.5-flash-lite",
+  "mode": "gemini",
+  "started_at_utc": "2026-12-13T23:12:29+00:00",
+  "finished_at_utc": "2026-12-13T23:14:13+00:00",
+  "status": "abandoned",
+  "result": null,
+  "reason": "El jugador interrumpió la partida.",
+  "maximum_turns": 5,
+  "turns_played": 0,
+  "rules": {
+    "zones_to_cross": 3,
+    "meal_turns": [
+      2,
+      4
+    ],
+    "starvation_damage": 6,
+    "noise_damage": "2 * max(0, noise - 1)",
+    "enemy_pattern": [
+      "windup",
+      "lunge",
+      "recover"
+    ],
+    "deterministic_actions": true,
+    "resource_caps": {
+      "health": 40,
+      "energy": 50,
+      "supplies": 4,
+      "ammo": 3,
+      "bandages": 2,
+      "keycards": 1
+    }
+  },
+  "initial_state": {
+    "health": 30,
+    "energy": 32,
+    "supplies": 1,
+    "ammo": 1,
+    "bandages": 1,
+    "keycards": 0,
+    "position": 0,
+    "bleeding": 0,
+    "noise": 0
+  },
+  "current_state": {
+    "health": 30,
+    "energy": 32,
+    "supplies": 1,
+    "ammo": 1,
+    "bandages": 1,
+    "keycards": 0,
+    "position": 0,
+    "bleeding": 0,
+    "noise": 0
+  },
+  "initial_world": [
+    {
+      "kind": "street",
+      "phase": 1,
+      "attack": 16,
+      "searched": false,
+      "loot": {
+        "keycards": 1,
+        "supplies": 1
+      }
+    },
+    {
+      "kind": "rooftops",
+      "phase": 2,
+      "attack": 17,
+      "searched": false,
+      "loot": {
+        "supplies": 1,
+        "ammo": 1
+      }
+    },
+    {
+      "kind": "gate",
+      "phase": 0,
+      "attack": 15,
+      "searched": false,
+      "loot": {
+        "keycards": 1,
+        "bandages": 1
+      }
+    }
+  ],
+  "current_world": [
+    {
+      "kind": "street",
+      "phase": 1,
+      "attack": 16,
+      "searched": false,
+      "loot": {
+        "keycards": 1,
+        "supplies": 1
+      }
+    },
+    {
+      "kind": "rooftops",
+      "phase": 2,
+      "attack": 17,
+      "searched": false,
+      "loot": {
+        "supplies": 1,
+        "ammo": 1
+      }
+    },
+    {
+      "kind": "gate",
+      "phase": 0,
+      "attack": 15,
+      "searched": false,
+      "loot": {
+        "keycards": 1,
+        "bandages": 1
+      }
+    }
+  ],
+  "atmosphere": {
+    "title": "Sombras bajo la ceniza gris",
+    "intro": "El viento aúlla entre ruinas metálicas, arrastrando un hedor acre a carne muerta y ozono. La luz parpadea, débil y enferma, sobre el asfalto frío.",
+    "rooms": [
+      "Niebla densa y baja abraza los adoquines rotos. El crujir de cristales resuena bajo pasos invisibles, mientras la neblina oculta siluetas hambrientas.",
+      "El viento azota las alturas con furia metálica. Bajo un cielo plomizo, el polvo gris danza y el frío congriela las manos sobre el hormigón.",
+      "Óxido y silencio pesado dominan el umbral metálico. Un hedor metálico impregna el aire húmedo, bajo la luz parpadeante de una tarde muerta."
+    ],
+    "source": "gemini"
+  },
+  "atmosphere_warning": "",
+  "api_calls": 2,
+  "generation_calls": 1,
+  "deletion_calls": 1,
+  "interactions": [
+    {
+      "id": "v1_ChdYaVlmYTZPMkQ3akN4ZElQdi1qcnVBTRIXWGlZZmE2TzJEN2pDeGRJUHYtanJ1QU0",
+      "created_at_utc": "2026-12-13T23:12:32+00:00",
+      "deletion_status": "deleted",
+      "delete_attempts": 1,
+      "deleted_at_utc": "2026-12-13T23:12:32+00:00",
+      "deletion_error": null
+    }
+  ],
+  "turns": []
+}
