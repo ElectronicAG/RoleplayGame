@@ -1,13 +1,13 @@
 {
   "version": 2,
-  "id": "baff07f62772439dacbd39f76b34a801",
+  "id": "dcfa1354c5b444adae0bee5e7f4fa72c",
   "player": "Kleper",
-  "seed": 5459651533873604611,
+  "seed": 108053881155146267,
   "language": "en",
-  "model": "gemini-3.5-flash-lite",
-  "mode": "local_fallback",
-  "started_at_utc": "2026-12-13T21:57:32+00:00",
-  "finished_at_utc": "2026-12-13T21:59:18+00:00",
+  "model": "gemini-4-hydrogen",
+  "mode": "gemini",
+  "started_at_utc": "2026-12-15T14:07:52+00:00",
+  "finished_at_utc": "2026-12-15T14:09:19+00:00",
   "status": "completed",
   "result": "died",
   "reason": "The fifth decision ended outside Aurora. The horde overran your position.",
@@ -49,11 +49,11 @@
   },
   "current_state": {
     "health": 0,
-    "energy": 17,
+    "energy": 30,
     "supplies": 0,
     "ammo": 1,
-    "bandages": 2,
-    "keycards": 1,
+    "bandages": 1,
+    "keycards": 0,
     "position": 2,
     "bleeding": 0,
     "noise": 0
@@ -61,8 +61,8 @@
   "initial_world": [
     {
       "kind": "market",
-      "phase": 0,
-      "attack": 14,
+      "phase": 2,
+      "attack": 17,
       "searched": false,
       "loot": {
         "supplies": 2,
@@ -72,7 +72,7 @@
     {
       "kind": "rooftops",
       "phase": 1,
-      "attack": 15,
+      "attack": 16,
       "searched": false,
       "loot": {
         "supplies": 1,
@@ -81,8 +81,8 @@
     },
     {
       "kind": "gate",
-      "phase": 1,
-      "attack": 16,
+      "phase": 2,
+      "attack": 17,
       "searched": false,
       "loot": {
         "keycards": 1,
@@ -93,8 +93,8 @@
   "current_world": [
     {
       "kind": "market",
-      "phase": 1,
-      "attack": 14,
+      "phase": 0,
+      "attack": 17,
       "searched": false,
       "loot": {
         "supplies": 2,
@@ -104,7 +104,7 @@
     {
       "kind": "rooftops",
       "phase": 2,
-      "attack": 15,
+      "attack": 16,
       "searched": false,
       "loot": {
         "supplies": 1,
@@ -113,9 +113,9 @@
     },
     {
       "kind": "gate",
-      "phase": 1,
-      "attack": 16,
-      "searched": true,
+      "phase": 2,
+      "attack": 17,
+      "searched": false,
       "loot": {
         "keycards": 1,
         "bandages": 1
@@ -123,30 +123,39 @@
     }
   ],
   "atmosphere": {
-    "title": "AURORA — THE LAST CROSSING",
-    "intro": "The shelter's final broadcast is barely audible. There is no promised rescue. Every minute you spend outside gives the dead more time to find you.",
+    "title": "Ash Over The Dead District",
+    "intro": "Cold drizzle falls through a bruised sky, carrying the stench of wet rust and spoiled grain. Distant sirens have long since died, leaving only the scrape of wind against shattered glass and the heavy, rhythmic groan of the infected.",
     "rooms": [
-      "Wind moves the empty price tags. A shutter taps against broken glass with the rhythm of a loose tooth.",
-      "The city stretches below a mesh of wire. The nearest roof smells of rain and rust.",
-      "A light burns behind Aurora's steel gate. Nobody on the other side calls your name."
+      "Stale produce rots beneath flickering fluorescent tubes, while overturned stalls cast jagged shadows across the damp, echoing concrete floor.",
+      "Bitter wind whips across tarred gravel, carrying the metallic tang of rain and distant smoke beneath a pale, overcast sky.",
+      "Floodlights buzz against the gathering gloom, illuminating rusted chain-link and wet asphalt slick with oil and fallen leaves."
     ],
-    "source": "local"
+    "source": "gemini"
   },
-  "atmosphere_warning": "Gemini unavailable (HTTP 503). Using local atmosphere; no generation retry.",
-  "api_calls": 1,
+  "atmosphere_warning": "",
+  "api_calls": 2,
   "generation_calls": 1,
-  "deletion_calls": 0,
-  "interactions": [],
+  "deletion_calls": 1,
+  "interactions": [
+    {
+      "id": "v1_Chd1VWtoYTdxV0xKTEhpTE1Qbi03TnlBbxIXdVVraGE3cVdMSkxIaUxNUG4tN055QW8",
+      "created_at_utc": "2026-12-15T14:07:58+00:00",
+      "deletion_status": "deleted",
+      "delete_attempts": 1,
+      "deleted_at_utc": "2026-12-15T14:07:58+00:00",
+      "deletion_error": null
+    }
+  ],
   "turns": [
     {
       "turn": 1,
-      "timestamp_utc": "2026-12-13T21:58:33+00:00",
-      "narration_source": "local",
-      "narrative": "Wind moves the empty price tags. A shutter taps against broken glass with the rhythm of a loose tooth.\n\nThe shop has two rations and one round, but NO keycard. Broken glass will make you bleed.",
+      "timestamp_utc": "2026-12-15T14:08:42+00:00",
+      "narration_source": "gemini",
+      "narrative": "Stale produce rots beneath flickering fluorescent tubes, while overturned stalls cast jagged shadows across the damp, echoing concrete floor.\n\nThe shop has two rations and one round, but NO keycard. Broken glass will make you bleed.",
       "room_before": {
         "kind": "market",
-        "phase": 0,
-        "attack": 14,
+        "phase": 2,
+        "attack": 17,
         "searched": false
       },
       "options": [
@@ -297,13 +306,13 @@
     },
     {
       "turn": 2,
-      "timestamp_utc": "2026-12-13T21:58:50+00:00",
-      "narration_source": "local",
-      "narrative": "The city stretches below a mesh of wire. The nearest roof smells of rain and rust.\n\nA rooftop bag holds a ration and one round, but NO keycard. The cheap fence route causes bleeding.",
+      "timestamp_utc": "2026-12-15T14:09:14+00:00",
+      "narration_source": "gemini",
+      "narrative": "Bitter wind whips across tarred gravel, carrying the metallic tang of rain and distant smoke beneath a pale, overcast sky.\n\nA rooftop bag holds a ration and one round, but NO keycard. The cheap fence route causes bleeding.",
       "room_before": {
         "kind": "rooftops",
         "phase": 1,
-        "attack": 15,
+        "attack": 16,
         "searched": false
       },
       "options": [
@@ -454,13 +463,13 @@
     },
     {
       "turn": 3,
-      "timestamp_utc": "2026-12-13T21:59:05+00:00",
-      "narration_source": "local",
-      "narrative": "A light burns behind Aurora's steel gate. Nobody on the other side calls your name.\n\nA guard's body holds a keycard and a bandage. Unlocking costs 4 energy; forcing the gate costs 22 and hurts.",
+      "timestamp_utc": "2026-12-15T14:09:17+00:00",
+      "narration_source": "gemini",
+      "narrative": "Floodlights buzz against the gathering gloom, illuminating rusted chain-link and wet asphalt slick with oil and fallen leaves.\n\nA guard's body holds a keycard and a bandage. Unlocking costs 4 energy; forcing the gate costs 22 and hurts.",
       "room_before": {
         "kind": "gate",
-        "phase": 1,
-        "attack": 16,
+        "phase": 2,
+        "attack": 17,
         "searched": false
       },
       "options": [
@@ -581,7 +590,7 @@
         "noise": 0
       },
       "state_after": {
-        "health": 14,
+        "health": 30,
         "energy": 10,
         "supplies": 0,
         "ammo": 1,
@@ -593,7 +602,7 @@
       },
       "damage": {
         "injury": 0,
-        "enemy": 16,
+        "enemy": 0,
         "bleeding": 0,
         "pursuit": 0,
         "starvation": 0,
@@ -601,7 +610,7 @@
       },
       "ration_used": false,
       "actual_changes": {
-        "health": -16,
+        "health": 0,
         "energy": 10,
         "supplies": 0,
         "ammo": 0,
@@ -615,13 +624,13 @@
     },
     {
       "turn": 4,
-      "timestamp_utc": "2026-12-13T21:59:11+00:00",
-      "narration_source": "local",
-      "narrative": "A light burns behind Aurora's steel gate. Nobody on the other side calls your name.\n\nA guard's body holds a keycard and a bandage. Unlocking costs 4 energy; forcing the gate costs 22 and hurts.",
+      "timestamp_utc": "2026-12-15T14:09:18+00:00",
+      "narration_source": "gemini",
+      "narrative": "Floodlights buzz against the gathering gloom, illuminating rusted chain-link and wet asphalt slick with oil and fallen leaves.\n\nA guard's body holds a keycard and a bandage. Unlocking costs 4 energy; forcing the gate costs 22 and hurts.",
       "room_before": {
         "kind": "gate",
-        "phase": 2,
-        "attack": 16,
+        "phase": 0,
+        "attack": 17,
         "searched": false
       },
       "options": [
@@ -731,7 +740,7 @@
       "action": "wait",
       "decision": "Catch your breath here, exposed to everything around you.",
       "state_before": {
-        "health": 14,
+        "health": 30,
         "energy": 10,
         "supplies": 0,
         "ammo": 1,
@@ -742,7 +751,7 @@
         "noise": 0
       },
       "state_after": {
-        "health": 8,
+        "health": 24,
         "energy": 20,
         "supplies": 0,
         "ammo": 1,
@@ -776,13 +785,13 @@
     },
     {
       "turn": 5,
-      "timestamp_utc": "2026-12-13T21:59:18+00:00",
-      "narration_source": "local",
-      "narrative": "A light burns behind Aurora's steel gate. Nobody on the other side calls your name.\n\nA guard's body holds a keycard and a bandage. Unlocking costs 4 energy; forcing the gate costs 22 and hurts.",
+      "timestamp_utc": "2026-12-15T14:09:19+00:00",
+      "narration_source": "gemini",
+      "narrative": "Floodlights buzz against the gathering gloom, illuminating rusted chain-link and wet asphalt slick with oil and fallen leaves.\n\nA guard's body holds a keycard and a bandage. Unlocking costs 4 energy; forcing the gate costs 22 and hurts.",
       "room_before": {
         "kind": "gate",
-        "phase": 0,
-        "attack": 16,
+        "phase": 1,
+        "attack": 17,
         "searched": false
       },
       "options": [
@@ -888,11 +897,11 @@
           "text": "Catch your breath here, exposed to everything around you."
         }
       ],
-      "chosen_option": 3,
-      "action": "search",
-      "decision": "Search the visible cache or body.",
+      "chosen_option": 4,
+      "action": "wait",
+      "decision": "Catch your breath here, exposed to everything around you.",
       "state_before": {
-        "health": 8,
+        "health": 24,
         "energy": 20,
         "supplies": 0,
         "ammo": 1,
@@ -904,31 +913,31 @@
       },
       "state_after": {
         "health": 0,
-        "energy": 17,
+        "energy": 30,
         "supplies": 0,
         "ammo": 1,
-        "bandages": 2,
-        "keycards": 1,
+        "bandages": 1,
+        "keycards": 0,
         "position": 2,
         "bleeding": 0,
         "noise": 0
       },
       "damage": {
         "injury": 0,
-        "enemy": 0,
+        "enemy": 17,
         "bleeding": 0,
         "pursuit": 0,
         "starvation": 0,
-        "deadline": 8
+        "deadline": 7
       },
       "ration_used": false,
       "actual_changes": {
-        "health": -8,
-        "energy": -3,
+        "health": -24,
+        "energy": 10,
         "supplies": 0,
         "ammo": 0,
-        "bandages": 1,
-        "keycards": 1,
+        "bandages": 0,
+        "keycards": 0,
         "position": 0,
         "bleeding": 0,
         "noise": 0

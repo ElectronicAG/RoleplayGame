@@ -1,0 +1,12 @@
+{
+  "title": "Ash Over The Dead District",
+  "intro": "Cold drizzle falls through a bruised sky, carrying the stench of wet rust and spoiled grain. Distant sirens have long since died, leaving only the scrape of wind against shattered glass and the heavy, rhythmic groan of the infected.",
+  "rooms": [
+    "Stale produce rots beneath flickering fluorescent tubes, while overturned stalls cast jagged shadows across the damp, echoing concrete floor.",
+    "Bitter wind whips across tarred gravel, carrying the metallic tang of rain and distant smoke beneath a pale, overcast sky.",
+    "Floodlights buzz against the gathering gloom, illuminating rusted chain-link and wet asphalt slick with oil and fallen leaves."
+  ],
+  "source": "gemini",
+  "key": "a94d294045b6b03f700c7fc8",
+  "version": 2
+}

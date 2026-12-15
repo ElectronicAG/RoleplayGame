@@ -85,7 +85,7 @@ class Master:
 
             self.client = genai.Client(
                 api_key=os.environ["GEMINI_API_KEY"].strip(),
-                http_options=types.HttpOptions(timeout=30_000,
+                http_options=types.HttpOptions(timeout=180_000,
                                                retry_options=types.HttpRetryOptions(attempts=1)),
             )
 
